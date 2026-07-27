@@ -10,10 +10,10 @@
 //      chrome:  'https://chromewebstore.google.com/detail/<ID>'
 //      yandex → используйте ту же ссылку, что и chrome (ставится из Chrome Web Store)
 const LINKS = {
-  chrome: '#',
+  chrome: 'https://chromewebstore.google.com/detail/heatcheck-%E2%80%94-faceit-cs2-st/jkobemleofffimnilfgobngcfadpljlh',
   firefox: 'https://addons.mozilla.org/addon/heatcheck-faceit-cs2-stats/',
-  opera: '#', // ставится из Chrome Web Store
-  yandex: '#', // ставится из Chrome Web Store
+  opera: '#', // ставится из Chrome Web Store, пока на модерации
+  yandex: 'https://chromewebstore.google.com/detail/heatcheck-%E2%80%94-faceit-cs2-st/jkobemleofffimnilfgobngcfadpljlh', // ставится из Chrome Web Store
 };
 
 const REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
